@@ -2,7 +2,7 @@
 
 Application interactive de Pierre-Feuille-Ciseaux en temps réel contrôlée par la main via une webcam. Le projet a été conçu en Python avec **OpenCV** pour la capture vidéo et **MediaPipe Tasks** pour la détection des points de repère de la main.
 
-Ce projet fait partie du projet Main robotique. Les deux projets ont pour objectif de jouer à pierre-feuille-ciseau en faisant bouger la main articulée pour former une pierre, un ciseaux ou une feuille.
+Ce projet fait partie du projet [Main articulée](https://github.com/theophile123/Main-Robot). Les deux projets ont pour objectif de jouer à pierre-feuille-ciseau en faisant bouger la main articulée pour former une pierre, un ciseaux ou une feuille.
 
 
 
