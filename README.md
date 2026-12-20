@@ -16,6 +16,7 @@ https://github.com/user-attachments/assets/8967776e-4f0b-4dd5-b69f-923a0e8dce5d
 - Affichage des points rouges sur le bout des 5 doigts et du nombre de doigts levés.
 - Reconnaissance des gestes : **Pierre**, **Feuille**, **Ciseau** ou **Illisible**.
 - Boucle de jeu non bloquante avec machine à états : attente, décompte de 3 secondes, tirage aléatoire de l'ordinateur et affichage du résultat.
+- 'ESPACE' pour jouet & 'q' pour quitter (il faut être sur la fenêtre webcam)
 
 *Pierre*
 
